@@ -5,3 +5,4 @@ foo
 *.text
 *.txt
 *.json
+*.vim
